@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "split_sizes": {
+    "train": 8980,
+    "validation": 1123,
+    "test": 1123
+  },
+  "preprocessing": "V3 — stemming, no stopword removal",
+  "best_svm_params": {
+    "ngram_max": 1,
+    "min_df": 2,
+    "C": 3.0
+  },
+  "svm_validation": {
+    "accuracy": 0.956366874443455,
+    "macro_f1": 0.955288830107357,
+    "macro_precision": 0.9579588397356122,
+    "macro_recall": 0.9530712003138474
+  },
+  "best_lda_k": 6,
+  "best_lda_coherence_cv": 0.4971847304155162,
+  "lda_dictionary_size": 15000,
+  "sklearn_version": "1.6.1",
+  "gensim_version": "4.4.0"
+}

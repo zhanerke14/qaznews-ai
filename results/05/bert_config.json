@@ -1,0 +1,82 @@
+{
+  "model_id": "distilbert/distilbert-base-multilingual-cased",
+  "revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "model_type": "distilbert",
+  "num_labels": 3,
+  "label_to_id": {
+    "Azattyq": 0,
+    "Baq.kz": 1,
+    "Egemen Qazaqstan": 2
+  },
+  "max_len": 384,
+  "special_count": 2,
+  "truncation": "head_tail",
+  "word_pattern": "[^\\W_]+(?:[-’'][^\\W_]+)*",
+  "name_prefixes": [
+    "азаттық",
+    "азаттык",
+    "azattyq",
+    "azattyk",
+    "егемен",
+    "egemen"
+  ],
+  "name_exact": [
+    "baq",
+    "baqkz",
+    "rfe",
+    "rferl",
+    "rl",
+    "баq",
+    "баqкз",
+    "бақ",
+    "бақкз"
+  ],
+  "year_regex": "(?<!\\d)(?:19\\d{2}|20\\d{2})(?!\\d)",
+  "preserve_case": true,
+  "seed": 42,
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "split_sizes": {
+    "train": 8980,
+    "validation": 1123,
+    "test": 1123
+  },
+  "trainable_parameter_names": [
+    "classifier.bias",
+    "classifier.weight",
+    "distilbert.transformer.layer.5.attention.k_lin.bias",
+    "distilbert.transformer.layer.5.attention.k_lin.weight",
+    "distilbert.transformer.layer.5.attention.out_lin.bias",
+    "distilbert.transformer.layer.5.attention.out_lin.weight",
+    "distilbert.transformer.layer.5.attention.q_lin.bias",
+    "distilbert.transformer.layer.5.attention.q_lin.weight",
+    "distilbert.transformer.layer.5.attention.v_lin.bias",
+    "distilbert.transformer.layer.5.attention.v_lin.weight",
+    "distilbert.transformer.layer.5.ffn.lin1.bias",
+    "distilbert.transformer.layer.5.ffn.lin1.weight",
+    "distilbert.transformer.layer.5.ffn.lin2.bias",
+    "distilbert.transformer.layer.5.ffn.lin2.weight",
+    "distilbert.transformer.layer.5.output_layer_norm.bias",
+    "distilbert.transformer.layer.5.output_layer_norm.weight",
+    "distilbert.transformer.layer.5.sa_layer_norm.bias",
+    "distilbert.transformer.layer.5.sa_layer_norm.weight",
+    "pre_classifier.bias",
+    "pre_classifier.weight"
+  ],
+  "total_params": 135326979,
+  "trainable_params": 7680771,
+  "best_epoch": 5,
+  "epochs_run": 5,
+  "validation": {
+    "accuracy": 0.8815672306322351,
+    "macro_f1": 0.8774450857784192,
+    "macro_precision": 0.8786396722662176,
+    "macro_recall": 0.8765129376342612,
+    "loss": 0.38549730051657183
+  },
+  "training_seconds": 182.82652187400004,
+  "validation_seconds": 4.186807203000058,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.24.1"
+}

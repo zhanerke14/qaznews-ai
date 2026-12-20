@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "cuda",
+  "seed": 42,
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "subset_sha256": "839720293eba05648cfd51ef23f0e6d95b3f711522e684cc84ef700b40eeaf5c",
+  "test_subset_size": 100,
+  "fewshot_examples": 3,
+  "max_article_tokens": 768,
+  "truncated_pct": 66.0,
+  "model_load_seconds": 71.96578749399998,
+  "paid_api_cost_usd": 0,
+  "transformers_version": "5.24.1",
+  "torch_version": "2.14.1+cu130"
+}

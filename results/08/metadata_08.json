@@ -1,0 +1,17 @@
+{
+  "model": "TF-IDF + LinearSVC",
+  "model_sha256": "1eec1336b0740cd03f6670168f516bdf750b3eda6dfb4fa1e0138432f4bfb5ec",
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "training": "03B, no retraining",
+  "validation": {
+    "model": "TF-IDF + SVM",
+    "prediction_agreement": 1.0,
+    "recovered_macro_f1": 0.9430559278588134,
+    "seconds": 2.997098969000035
+  },
+  "test_n": 1123,
+  "test_accuracy": 0.9510240427426536,
+  "test_macro_f1": 0.9483391400435668,
+  "smoke_test_count": 3,
+  "language": "kk"
+}

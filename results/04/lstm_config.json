@@ -1,0 +1,60 @@
+{
+  "model": "NewsBiLSTM",
+  "vocab_size": 20000,
+  "embedding_dim": 128,
+  "hidden_dim": 64,
+  "dropout": 0.3,
+  "num_classes": 3,
+  "label_to_id": {
+    "Azattyq": 0,
+    "Baq.kz": 1,
+    "Egemen Qazaqstan": 2
+  },
+  "pad_id": 0,
+  "unk_id": 1,
+  "max_len": 512,
+  "truncation": "head_tail",
+  "word_pattern": "[^\\W_]+(?:[-’'][^\\W_]+)*",
+  "name_prefixes": [
+    "азаттық",
+    "азаттык",
+    "azattyq",
+    "azattyk",
+    "егемен",
+    "egemen"
+  ],
+  "name_exact": [
+    "baq",
+    "baqkz",
+    "rfe",
+    "rferl",
+    "rl",
+    "баq",
+    "баqкз",
+    "бақ",
+    "бақкз"
+  ],
+  "year_regex": "(?<!\\d)(?:19\\d{2}|20\\d{2})(?!\\d)",
+  "stemming": false,
+  "seed": 42,
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "split_sizes": {
+    "train": 8980,
+    "validation": 1123,
+    "test": 1123
+  },
+  "best_epoch": 7,
+  "epochs_run": 10,
+  "validation": {
+    "accuracy": 0.8655387355298308,
+    "macro_f1": 0.8620457443126339,
+    "macro_precision": 0.864101017569431,
+    "macro_recall": 0.8603874339168457,
+    "loss": 0.46907470795265394
+  },
+  "training_seconds": 62.98150468800003,
+  "validation_seconds": 0.40540719800003444,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130"
+}

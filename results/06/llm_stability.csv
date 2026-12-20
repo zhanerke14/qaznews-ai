@@ -1,0 +1,3 @@
+mode,n,same_answer_rate,same_valid_answer_rate,both_correct_rate
+zeroshot,20,1.0,0.1,0.0
+fewshot,20,0.8,0.75,0.2

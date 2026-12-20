@@ -1,0 +1,25 @@
+{
+  "name_prefixes": [
+    "азаттық",
+    "азаттык",
+    "azattyq",
+    "azattyk",
+    "егемен",
+    "egemen"
+  ],
+  "name_exact": [
+    "baq",
+    "baqkz",
+    "rfe",
+    "rferl",
+    "rl",
+    "баq",
+    "баqкз",
+    "бақ",
+    "бақкз"
+  ],
+  "year_regex": "(?<!\\d)(?:19\\d{2}|20\\d{2})(?!\\d)",
+  "primary_rule": "remove outlet tokens + years",
+  "word_tokenizer": "[^\\W_]+(?:[-’'][^\\W_]+)*",
+  "note": "Келесі модельдерде бастапқы мәтін токендерінен алып тастау; SVM үшін V3 стемминг."
+}

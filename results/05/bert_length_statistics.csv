@@ -1,0 +1,3 @@
+split,documents,mean_length_with_special,truncated_docs,truncated_pct,removed_content_token_pct
+train,8980,796.2871937639198,6080,67.70601336302894,56.72391334612607
+validation,1123,752.4870881567231,743,66.16206589492431,54.76799276694151

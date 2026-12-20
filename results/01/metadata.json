@@ -1,0 +1,19 @@
+{
+  "dataset": "https://huggingface.co/datasets/kurumikz/kaz-news-corpus",
+  "file_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "seed": 42,
+  "raw_rows": 11814,
+  "final_rows": 11226,
+  "mean_words": 297.9019241047568,
+  "class_counts": {
+    "Azattyq": 3839,
+    "Baq.kz": 4421,
+    "Egemen Qazaqstan": 2966
+  },
+  "split_sizes": {
+    "train": 8980,
+    "validation": 1123,
+    "test": 1123
+  },
+  "split_manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d"
+}

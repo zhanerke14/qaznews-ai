@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "split_sizes": {
+    "train": 8980,
+    "validation": 1123,
+    "test": 1123
+  },
+  "eda": {
+    "train_documents": 8980,
+    "train_tokens": 2706089,
+    "train_vocabulary": 157296,
+    "hapax_words": 75858,
+    "mean_words": 301.34621380846323,
+    "median_words": 196.0
+  },
+  "selected_preprocessing": "V3 — стемминг",
+  "validation_macro_f1": 0.9519987697125396,
+  "tokenizers_version": "0.23.3"
+}

@@ -1,0 +1,6 @@
+condition,changed_documents,changed_pct
+clean,0,0.0
+uppercase,100,100.0
+typos,100,100.0
+lexical_paraphrase,53,53.0
+noise,100,100.0

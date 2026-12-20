@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "manifest_sha256": "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d",
+  "dataset_sha256": "a2eb69a1df8e311477aad223187786a204301a567dfdb2f73c99fb86cb8b3997",
+  "subset_sha256": "839720293eba05648cfd51ef23f0e6d95b3f711522e684cc84ef700b40eeaf5c",
+  "full_test_size": 1123,
+  "common_subset": 100,
+  "best_full_test_model": "TF-IDF + SVM",
+  "checkpoint_validation": [
+    {
+      "model": "TF-IDF + SVM",
+      "prediction_agreement": 1.0,
+      "recovered_macro_f1": 0.9430559278588134,
+      "seconds": 2.997098969000035
+    },
+    {
+      "model": "BiLSTM",
+      "prediction_agreement": 1.0,
+      "recovered_macro_f1": 0.8620457443126339,
+      "seconds": 1.7809392440000238
+    },
+    {
+      "model": "DistilBERT",
+      "prediction_agreement": 1.0,
+      "recovered_macro_f1": 0.8774450857784192,
+      "seconds": 4.874598091999985
+    }
+  ],
+  "error_examples": 12,
+  "device": "cuda"
+}
