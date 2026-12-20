@@ -1,0 +1,23 @@
+# Local data, saved weights and original result archives
+*.zip
+*.jsonl
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.bin
+qaznews_stage_*/
+data/
+artifacts/*
+!artifacts/README.md
+.env
+.env.*
+!.env.example
+*.token
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
