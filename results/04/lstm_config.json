@@ -53,8 +53,8 @@
     "macro_recall": 0.8603874339168457,
     "loss": 0.46907470795265394
   },
-  "training_seconds": 62.98150468800003,
-  "validation_seconds": 0.40540719800003444,
+  "training_seconds": 63.3720517769998,
+  "validation_seconds": 0.29584197200165363,
   "device": "cuda",
   "torch_version": "2.14.1+cu130"
 }

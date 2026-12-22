@@ -10,20 +10,20 @@
     {
       "model": "TF-IDF + SVM",
       "prediction_agreement": 1.0,
-      "recovered_macro_f1": 0.9430559278588134,
-      "seconds": 2.997098969000035
+      "recovered_macro_f1": 0.9439802706926338,
+      "seconds": 2.0287625990004017
     },
     {
       "model": "BiLSTM",
       "prediction_agreement": 1.0,
       "recovered_macro_f1": 0.8620457443126339,
-      "seconds": 1.7809392440000238
+      "seconds": 1.1213995260004594
     },
     {
       "model": "DistilBERT",
       "prediction_agreement": 1.0,
-      "recovered_macro_f1": 0.8774450857784192,
-      "seconds": 4.874598091999985
+      "recovered_macro_f1": 0.8773126051579331,
+      "seconds": 5.965622923999035
     }
   ],
   "error_examples": 12,

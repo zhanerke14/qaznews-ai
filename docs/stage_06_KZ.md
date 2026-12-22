@@ -4,11 +4,11 @@
 - 100 бірдей стратификацияланған test құжаты; 3-shot мысалдары тек Train-нен.
 - Қысқартылған мақалалар: 66.00%.
 - API шығыны: $0 (Colab ресурсын есепке алмайды).
-- Модельді жүктеу: 71.97 секунд.
+- Модельді жүктеу: 20.66 секунд.
 
 ## Нәтижелер
-- zeroshot: Accuracy=0.0100, Macro-F1=0.0159, Precision=0.0417, Recall=0.0098, INVALID=92, inference=30.02 сек.
-- fewshot: Accuracy=0.2600, Macro-F1=0.1833, Precision=0.2300, Recall=0.3243, INVALID=5, inference=46.95 сек.
+- zeroshot: Accuracy=0.0100, Macro-F1=0.0159, Precision=0.0417, Recall=0.0098, INVALID=92, inference=35.29 сек.
+- fewshot: Accuracy=0.2600, Macro-F1=0.1833, Precision=0.2300, Recall=0.3243, INVALID=5, inference=56.01 сек.
 
 ## Тұрақтылық (20 мәтін / тәсіл)
 - zeroshot: бірдей жарамды жауап=10.00%, екі жауап та дұрыс=0.00%.

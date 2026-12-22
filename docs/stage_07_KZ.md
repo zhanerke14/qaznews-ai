@@ -1,30 +1,30 @@
 # QazNews AI — 07. Қорытынды Test және тұрақтылық
 
 ## Толық 1123 test мәтіні
-- TF-IDF + SVM: Accuracy=0.9510, Macro-F1=0.9483, Precision=0.9529, Recall=0.9450.
-- DistilBERT: Accuracy=0.8878, Macro-F1=0.8826, Precision=0.8880, Recall=0.8788.
+- TF-IDF + SVM: Accuracy=0.9492, Macro-F1=0.9467, Precision=0.9514, Recall=0.9433.
+- DistilBERT: Accuracy=0.8887, Macro-F1=0.8834, Precision=0.8891, Recall=0.8796.
 - BiLSTM: Accuracy=0.8833, Macro-F1=0.8795, Precision=0.8806, Recall=0.8786.
 
 ## Бірдей 100 test мәтіні (LLM-мен салыстыру)
-- TF-IDF + SVM: Accuracy=0.9600, Macro-F1=0.9563.
+- TF-IDF + SVM: Accuracy=0.9500, Macro-F1=0.9473.
 - DistilBERT: Accuracy=0.9300, Macro-F1=0.9269.
 - BiLSTM: Accuracy=0.9000, Macro-F1=0.8985.
 - Qwen3 fewshot: Accuracy=0.2600, Macro-F1=0.1833.
 - Qwen3 zeroshot: Accuracy=0.0100, Macro-F1=0.0159.
 
 ## Тұрақтылық: Macro-F1 өзгерісі
-- TF-IDF + SVM, clean: 0.9563; өзгеріс +0.00 п.т.; өзгерген құжаттар 0/100.
-- TF-IDF + SVM, uppercase: 0.9563; өзгеріс +0.00 п.т.; өзгерген құжаттар 100/100.
-- TF-IDF + SVM, typos: 0.9474; өзгеріс -0.90 п.т.; өзгерген құжаттар 100/100.
-- TF-IDF + SVM, lexical_paraphrase: 0.9563; өзгеріс +0.00 п.т.; өзгерген құжаттар 53/100.
-- TF-IDF + SVM, noise: 0.9678; өзгеріс +1.15 п.т.; өзгерген құжаттар 100/100.
+- TF-IDF + SVM, clean: 0.9473; өзгеріс +0.00 п.т.; өзгерген құжаттар 0/100.
+- TF-IDF + SVM, uppercase: 0.9473; өзгеріс +0.00 п.т.; өзгерген құжаттар 100/100.
+- TF-IDF + SVM, typos: 0.9474; өзгеріс +0.01 п.т.; өзгерген құжаттар 100/100.
+- TF-IDF + SVM, lexical_paraphrase: 0.9563; өзгеріс +0.90 п.т.; өзгерген құжаттар 53/100.
+- TF-IDF + SVM, noise: 0.9678; өзгеріс +2.06 п.т.; өзгерген құжаттар 100/100.
 - BiLSTM, clean: 0.8985; өзгеріс +0.00 п.т.; өзгерген құжаттар 0/100.
 - BiLSTM, uppercase: 0.8985; өзгеріс +0.00 п.т.; өзгерген құжаттар 100/100.
 - BiLSTM, typos: 0.8988; өзгеріс +0.03 п.т.; өзгерген құжаттар 100/100.
 - BiLSTM, lexical_paraphrase: 0.8985; өзгеріс +0.00 п.т.; өзгерген құжаттар 53/100.
 - BiLSTM, noise: 0.8985; өзгеріс +0.00 п.т.; өзгерген құжаттар 100/100.
 - DistilBERT, clean: 0.9269; өзгеріс +0.00 п.т.; өзгерген құжаттар 0/100.
-- DistilBERT, uppercase: 0.3665; өзгеріс -56.04 п.т.; өзгерген құжаттар 100/100.
+- DistilBERT, uppercase: 0.3483; өзгеріс -57.86 п.т.; өзгерген құжаттар 100/100.
 - DistilBERT, typos: 0.9380; өзгеріс +1.10 п.т.; өзгерген құжаттар 100/100.
 - DistilBERT, lexical_paraphrase: 0.9269; өзгеріс +0.00 п.т.; өзгерген құжаттар 53/100.
 - DistilBERT, noise: 0.9380; өзгеріс +1.10 п.т.; өзгерген құжаттар 100/100.

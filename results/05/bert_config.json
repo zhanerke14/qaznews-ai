@@ -69,13 +69,13 @@
   "epochs_run": 5,
   "validation": {
     "accuracy": 0.8815672306322351,
-    "macro_f1": 0.8774450857784192,
-    "macro_precision": 0.8786396722662176,
+    "macro_f1": 0.8773126051579331,
+    "macro_precision": 0.878359826744988,
     "macro_recall": 0.8765129376342612,
-    "loss": 0.38549730051657183
+    "loss": 0.38615913435614413
   },
-  "training_seconds": 182.82652187400004,
-  "validation_seconds": 4.186807203000058,
+  "training_seconds": 199.54945600599967,
+  "validation_seconds": 3.3554677110005287,
   "device": "cuda",
   "torch_version": "2.14.1+cu130",
   "transformers_version": "5.24.1"

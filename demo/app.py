@@ -10,7 +10,7 @@ from pathlib import Path
 import joblib
 import numpy as np
 
-MODEL_SHA = "1eec1336b0740cd03f6670168f516bdf750b3eda6dfb4fa1e0138432f4bfb5ec"
+MODEL_SHA = "78e1159a6698169d79ab5f46850e77de941e53b28b0147d6f2a144f23f782f5d"
 MANIFEST_SHA = "6c6b18a9e5d43efc57b557c4c5bbca718f1591e6b3c134d33cc1cd895ecfe48d"
 CLASSES = ["Azattyq", "Baq.kz", "Egemen Qazaqstan"]
 # Демо үшін авторлық, әдейі құрастырылған мәтіндер; тест деректерінен алынбаған.
@@ -188,7 +188,7 @@ def build_app(bundle):
     with gr.Blocks(theme=gr.themes.Soft(primary_hue="teal", neutral_hue="slate"), css=CSS,
                    title="QazNews AI") as demo:
         gr.Markdown("# QazNews AI\nҚазақ тіліндегі жаңалықтың ықтимал дереккөзін анықтаңыз.", elem_id="hero")
-        gr.Markdown("**Сынақ нәтижесі (1123 мақала):** 95,10% Accuracy · 94,83% Macro-F1  |  TF-IDF + SVM", elem_id="metrics")
+        gr.Markdown("**Сынақ нәтижесі (1123 мақала):** 94,92% Accuracy · 94,67% Macro-F1  |  TF-IDF + SVM", elem_id="metrics")
         with gr.Row():
             with gr.Column(scale=6):
                 article = gr.Textbox(label="Жаңалық мәтіні", placeholder="Қазақ тіліндегі мақала мәтінін осында енгізіңіз...",
